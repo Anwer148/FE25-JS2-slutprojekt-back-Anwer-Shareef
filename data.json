@@ -1,0 +1,69 @@
+{
+  "tasks": [
+    {
+      "timestamp": "2026-03-21T00:04:51.498Z",
+      "title": "Mario",
+      "description": "Det behöver snygga till designen lite",
+      "category": "Frontend",
+      "status": "done",
+      "id": "11307e7c-c987-4565-8595-0d362fe65762",
+      "assigned": "d93745b1-9cef-4f44-a679-776f499acdef"
+    },
+    {
+      "timestamp": "2026-03-21T00:08:27.027Z",
+      "title": "sara",
+      "description": "Användarvänligheten (UX) behöver förbättras i den här versionen",
+      "category": "UX",
+      "status": "in progress",
+      "id": "10f2f812-c99c-4a48-a69a-18d3da525696",
+      "assigned": "1df230f3-82ae-426e-ab79-17c36c3b2d39"
+    },
+    {
+      "timestamp": "2026-03-21T00:13:04.605Z",
+      "title": "Frank",
+      "description": "Kan inte logga in just nu. Hjälp !!!",
+      "category": "Backend",
+      "status": "in progress",
+      "id": "63b9bdb1-d94f-4fbf-8f47-0b01a8754fa4",
+      "assigned": "97d50eb2-0357-4708-9100-b72973cddc52"
+    },
+    {
+      "timestamp": "2026-03-21T00:22:33.615Z",
+      "title": "leo",
+      "description": "Designen behöver fixas",
+      "category": "Frontend",
+      "status": "new",
+      "id": "bc27b013-530f-4e1a-8114-c4df70b0bb41"
+    }
+  ],
+  "members": [
+    {
+      "name": "Mario",
+      "roles": [
+        "Frontend"
+      ],
+      "id": "d93745b1-9cef-4f44-a679-776f499acdef"
+    },
+    {
+      "name": "Sara",
+      "roles": [
+        "UX"
+      ],
+      "id": "1df230f3-82ae-426e-ab79-17c36c3b2d39"
+    },
+    {
+      "name": "Frank",
+      "roles": [
+        "Backend"
+      ],
+      "id": "97d50eb2-0357-4708-9100-b72973cddc52"
+    },
+    {
+      "name": "leo",
+      "roles": [
+        "Frontend"
+      ],
+      "id": "6229b13d-941d-4200-8585-15ee9dfa5b5a"
+    }
+  ]
+}
